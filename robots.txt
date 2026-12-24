@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://florencejammes.github.io/sitemap.xml
